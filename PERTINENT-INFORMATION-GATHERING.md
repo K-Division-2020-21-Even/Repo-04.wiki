@@ -1,7 +1,7 @@
-**GESTURE CONTROLLED BOT DEFINITION:**
+1. **GESTURE CONTROLLED BOT DEFINITION:**
 A gesture controlled bot is controlled by using hand in place of any other method like buttons or joystick. Here one only needs to move hand to control the 
 robot. A transmitting device is used in hand which contains RF transmitter and accelero-meter.
-**Required Components:**
+2**Required Components:**
 Arduino UNO
 DC Motors
 Accelerometer
@@ -14,7 +14,7 @@ Battery Connector
 USB cable
 Robot Chasis
 ​RF Pair
-**WORKING AND EXPLANATION OF GESTURE CONTROLLED BOT:**
+3.**WORKING AND EXPLANATION OF GESTURE CONTROLLED BOT:**
 Gesture Controlled Robot is divided into two sections:
 
 Transmitter part
@@ -22,7 +22,7 @@ Receiver part
 In transmitter part an accelerometer and a RF transmitter unit is used. As we have already discussed that accelerometer gives an analog output so here we need to convert this analog data in to digital. For this purpose we have used 4 channel comparator circuit in place of any ADC. By setting reference voltage we gets a digital signal and then apply this signal to HT12E encoder to encode data or converting it into serial form and then send this data by using RF transmitter into the environment.
 
 At the receiver end we have used RF receiver to receive data and then applied to HT12D decoder. This decoder IC converts received serial data to parallel and then read by using aurdino. According to received data we drive robot by using two DC motor in forward, reverse, left, right and stop direction.
-MOVEMENTS OF WORKING OF GESTURE CONTROLLED BOT:
+4.**MOVEMENTS OF WORKING OF GESTURE CONTROLLED BOT:**
 There are total five conditions for this Gesture controlled Robot which are giving below:
 
 Movement of hand	Input for Arduino from gesture		
@@ -32,7 +32,7 @@ Tilt right	0	0	0	1	Turn Right
 Tilt left	0	0	1	0	Turn Left
 Tilt back	1	0	0	0	Backward
 Tilt front	0	1	0	0	Forward
-**CODE FOR WORKING OF GESTURE CONTROLLED BOT:**
+5.**CODE FOR WORKING OF GESTURE CONTROLLED BOT:**
 #define FD 16
 #define BD 17
 #define LD 18
@@ -119,7 +119,7 @@ void loop()
   else
   Stop();
 }
-**APPLICATIONS OF GESTURE CONTROLLED ROBOT:**
+6.**APPLICATIONS OF GESTURE CONTROLLED ROBOT:**
 1.Gestures can be used for control interactions for entertainment purposes such as gaming to make the game player's experience more interactive or immersive.
 2.Through the use of gesture recognition, remote control with the wave of a hand of various devices if possible.
 3.Industrial application for trolley control, lift control etc.
