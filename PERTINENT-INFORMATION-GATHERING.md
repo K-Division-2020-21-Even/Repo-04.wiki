@@ -36,11 +36,17 @@ There are total five conditions for this Gesture controlled Robot which are givi
 
 Movement of hand	Input for Arduino from gesture		
 Side	D3	D2	D1	D0	Direction
+
 Stable	0	0	0	0	Stop
+
 Tilt right	0	0	0	1	Turn Right
+
 Tilt left	0	0	1	0	Turn Left
+
 Tilt back	1	0	0	0	Backward
-Tilt front	0	1	0	0	Forward/
+
+Tilt front	0	1	0	0	Forward
+
 
 5.**CODE FOR WORKING OF GESTURE CONTROLLED BOT:**
 #define FD 16
