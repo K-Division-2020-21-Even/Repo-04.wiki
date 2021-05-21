@@ -3,18 +3,31 @@ A gesture controlled bot is controlled by using hand in place of any other metho
 robot. A transmitting device is used in hand which contains RF transmitter and accelero-meter.
 
 2**Required Components:**
-Arduino UNO
-DC Motors
-Accelerometer
-HT12D
-HT12E
-RF Pair
-Motor Driver L293D
-9 Volt Battery
-Battery Connector
-USB cable
-Robot Chasis
-​RF Pair
+
+1. Arduino UNO
+
+2.DC Motors
+
+3.Accelerometer
+
+4.HT12D
+
+5.HT12E
+
+6.RF Pair
+
+7.Motor Driver L293D
+
+8.9 Volt Battery
+
+9.Battery Connector
+
+10.USB cable
+
+11.Robot Chasis
+
+12.​RF Pair
+
 
 3.**WORKING AND EXPLANATION OF GESTURE CONTROLLED BOT:**
 
