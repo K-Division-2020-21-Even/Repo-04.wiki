@@ -4,7 +4,7 @@ robot. A transmitting device is used in hand which contains RF transmitter and a
 
 2.**Required Components:**
 
-1. Arduino UNO
+1.Arduino UNO
 
 2.DC Motors
 
