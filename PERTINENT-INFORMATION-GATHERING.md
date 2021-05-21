@@ -1,8 +1,8 @@
-1. **GESTURE CONTROLLED BOT DEFINITION:**
+1.**GESTURE CONTROLLED BOT DEFINITION:**
 A gesture controlled bot is controlled by using hand in place of any other method like buttons or joystick. Here one only needs to move hand to control the 
 robot. A transmitting device is used in hand which contains RF transmitter and accelero-meter.
 
-2**Required Components:**
+2.**Required Components:**
 
 1. Arduino UNO
 
