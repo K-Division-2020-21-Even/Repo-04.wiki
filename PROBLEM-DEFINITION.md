@@ -1,4 +1,4 @@
-|SL.NO|QUESTION|ANSWER|O/C/F|
+|SL.NO|QUESTION|ANSWER| Objective/Constraint/Function|
 |-----|--------|------|-----|
 | 1   |Is the robot actually required in today's scenario| Yes it is! As it finds many uses| Function|
 | 2   |What is your budget| Around 4000| Constraint|
