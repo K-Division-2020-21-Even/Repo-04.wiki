@@ -9,7 +9,7 @@
 | 7   |What would be better online controlled robot or offline| Online is better than offline| Function|
 | 8   |What should be its battery backup?| 3 Hours| Constraint|
 | 9   |Would you expect night light sensors?| Yes obviously| Objective|
-| 10  |What is the size of the robot are you expecting| Dimensions 70cm*50cm*15cm| Constraint|
+| 10  |What is the size of the robot are you expecting| Dimensions 70cmX0cmX15cm| Constraint|
 | 11  |As a customer what would you expect?| Gathering information| Function|
 | 12  |Can the robot be controlled through mobile?| If required yes!| Objective|
 | 13  |What should be the weight of the robot?| Around 1kg-1,5kg| Objective|
