@@ -13,4 +13,7 @@ ESTABLISHING FUNCTIONS:
 |10.  |Capture photos|
 |11.   |Movement of bot according to gestures|
 
+
+
+
                                               
