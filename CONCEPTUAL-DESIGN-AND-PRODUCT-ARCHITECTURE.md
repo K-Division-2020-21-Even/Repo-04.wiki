@@ -14,6 +14,10 @@ ESTABLISHING FUNCTIONS:
 |11.   |Movement of bot according to gestures|
 
 
+![function tree](https://user-images.githubusercontent.com/84075582/122093678-ef13d480-ce28-11eb-89c2-c8dd2ca3d00f.jpg)
+
+
+
 
 
                                               
